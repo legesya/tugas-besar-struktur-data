@@ -1,0 +1,12 @@
+Ibnu Kurniawan|USR001|TM001|Telkom University
+Isyahudi Maulana|USR002|TM001|Telkom University
+Virus Shafani|USR003|TM001|Telkom University
+Nadia Pterodactyl|USR004|TM002|Institut Teknologi Bandung
+Fikri Kusep|USR005|TM002|Institut Teknologi Bandung
+El Huan Amigos|USR006|TM002|Universitas Padjadjaran
+Ucup Kopling|USR007|TM003|Universitas Indonesia
+Saman Brembo|USR008|TM003|Universitas Indonesia
+Rustam Galon|USR009|TM004|Universitas Gadjah Mada
+Kodir Bengkel|USR010|TM004|Universitas Gadjah Mada
+Arie.cpp|USR011|TM005|Institut Teknologi Sepuluh Nopember
+Legesya|USR012|-|Telkom University

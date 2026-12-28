@@ -1,0 +1,25 @@
+SQL Injection Challenge|CH001|Web Exploitation|TelSec{sql_injection_001}|500
+Cross Site Scripting|CH002|Web Exploitation|TelSec{xss_002}|400
+Hidden in Plain Sight|CH003|Steganography|TelSec{hidden_plain_sight}|300
+Memory Dump Investigation|CH004|Digital Forensics|TelSec{memory_dump_004}|600
+Reverse the Binary|CH005|Reverse Engineering|TelSec{reverse_binary_005}|500
+Caesar Never Dies|CH006|Cryptography|TelSec{caesar_006}|200
+The Lost Password|CH007|Digital Forensics|TelSec{lost_password_007}|350
+Stack Overflow Basics|CH008|Binary Exploitation|TelSec{stack_overflow_008}|700
+Network Traffic Analysis|CH009|Network Forensics|TelSec{network_traffic_009}|450
+Broken Authentication|CH010|Web Exploitation|TelSec{broken_auth_010}|500
+Encrypted Memories|CH011|Cryptography|TelSec{encrypted_memories_011}|600
+Deleted Evidence|CH012|Digital Forensics|TelSec{deleted_evidence_012}|550
+The Hidden Payload|CH013|Steganography|TelSec{hidden_payload_013}|300
+Format String Attack|CH014|Binary Exploitation|TelSec{format_string_014}|750
+Linux Kernel Secrets|CH015|System Security|TelSec{kernel_secrets_015}|800
+DNS Exfiltration|CH016|Network Forensics|TelSec{dns_exfiltration_016}|650
+Broken Access Control|CH017|Web Exploitation|TelSec{broken_access_017}|400
+Assembly Language|CH018|Reverse Engineering|TelSec{assembly_018}|500
+Rainbow Table|CH019|Cryptography|TelSec{rainbow_table_019}|350
+The Forgotten Registry|CH020|Digital Forensics|TelSec{forgotten_registry_020}|600
+Heap Exploitation|CH021|Binary Exploitation|TelSec{heap_exploitation_021}|850
+Phantom Process|CH022|Memory Forensics|TelSec{phantom_process_022}|700
+JWT Authentication Bypass|CH023|Web Exploitation|TelSec{jwt_bypass_023}|550
+Packet Reconstruction|CH024|Network Forensics|TelSec{packet_reconstruction_024}|650
+The Final Evidence|CH025|Digital Forensics|TelSec{final_evidence_025}|1000
